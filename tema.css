@@ -1,0 +1,76 @@
+/* ===== Tema Como Funciona Aquilo: planta técnica, engrenagens e montagem peça por peça ===== */
+.tema-aquilo { --laranja: #E2714A; --azul: #2F6FB5; --grade: rgba(126, 170, 214, .09); --brilho: rgba(255, 209, 102, .12); --sombra-btn: rgba(255, 209, 102, .3); }
+.tema-aquilo h1, .tema-aquilo h2, .tema-aquilo h3, .tema-aquilo .logo, .tema-aquilo .preco strong, .tema-aquilo .dias, .tema-aquilo .tarja b { font-family: 'Trebuchet MS', 'Segoe UI', Titulo, sans-serif; font-weight: 700; letter-spacing: -.01em; }
+.tema-aquilo .barra { background: rgba(28, 38, 48, .96); }
+.tema-aquilo { background-image: linear-gradient(var(--grade) 1px, transparent 1px), linear-gradient(90deg, var(--grade) 1px, transparent 1px); background-size: 32px 32px; }
+
+/* Topo: planta azul que desliza, engrenagens ao fundo e um traço sendo desenhado */
+.tema-aquilo .hero { background: linear-gradient(rgba(126, 170, 214, .13) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(126, 170, 214, .13) 1px, transparent 1px) 0 0 / 32px 32px, radial-gradient(80% 70% at 70% 20%, rgba(47, 111, 181, .45), transparent 70%), var(--bg); animation: planta 30s linear infinite; }
+@keyframes planta { to { background-position: 32px 32px, 32px 32px, 0 0, 0 0; } }
+.tema-aquilo .eng-fundo { color: rgba(126, 170, 214, .16); }
+.tema-aquilo .eng-fundo svg { width: 100%; height: 100%; }
+.tema-aquilo .e1 { width: 420px; height: 420px; right: -140px; top: -120px; animation: gira 40s linear infinite; }
+.tema-aquilo .e2 { width: 220px; height: 220px; right: 200px; top: 180px; animation: gira 20s linear infinite reverse; opacity: .7; }
+.tema-aquilo .traco { left: 0; bottom: 30px; width: 100%; height: 120px; overflow: visible; }
+.tema-aquilo .traco path { fill: none; stroke: rgba(255, 209, 102, .35); stroke-width: 2; stroke-dasharray: 8 8; vector-effect: non-scaling-stroke; animation: tracejado 2s linear infinite; }
+@keyframes tracejado { to { stroke-dashoffset: -32; } }
+@keyframes gira { to { rotate: 360deg; } }
+.tema-aquilo .eyebrow { background: transparent; border: 1.5px dashed var(--yellow); border-radius: 6px; letter-spacing: .08em; text-transform: uppercase; }
+
+/* Mascote: engrenagem gira, o anel rebobina ao contrário e a dúvida dá um pulo curto */
+.tema-aquilo .mascote { width: 104px; right: -8px; top: -40px; }
+.tema-aquilo .mascote .duvida { transform-box: fill-box; transform-origin: center bottom; animation: duvida 4s cubic-bezier(.2, .8, .2, 1) infinite; }
+@keyframes duvida { 0%, 70%, 100% { transform: none; } 78% { transform: translateY(-18px); } 86% { transform: none; } }
+.tema-aquilo .cota { position: absolute; z-index: 4; left: 50%; bottom: 26px; translate: -50% 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; font: 700 .7rem/1 Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: rgba(28, 38, 48, .9); border: 1.5px dashed rgba(126, 170, 214, .45); padding: 7px 10px; border-radius: 6px; }
+.tema-aquilo .cota b { color: var(--yellow); font-size: .9rem; }
+.tema-aquilo .cota b:last-of-type { display: inline-block; animation: gira 2.4s linear infinite reverse; }
+.tema-aquilo .phone { border-color: #3B4F63; }
+.tema-aquilo .h-phones { padding-bottom: 44px; }
+
+/* Faixa: régua de medidas */
+.tema-aquilo .faixa { background: var(--bg2); color: var(--text); border-block: 1.5px dashed rgba(126, 170, 214, .4); position: relative; }
+.tema-aquilo .faixa::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 7px; background: repeating-linear-gradient(90deg, rgba(126, 170, 214, .5) 0 1px, transparent 1px 12px); pointer-events: none; }
+.tema-aquilo .faixa em { font-style: normal; color: var(--laranja); display: inline-block; animation: gira 6s linear infinite; }
+
+/* Títulos com cota técnica */
+.tema-aquilo .kicker { color: var(--yellow); border: 1.5px dashed currentColor; padding: 4px 10px; border-radius: 4px; }
+.tema-aquilo section h2::after { width: 140px; height: 12px; background: linear-gradient(var(--yellow), var(--yellow)) center / 100% 2px no-repeat, linear-gradient(var(--yellow), var(--yellow)) left / 2px 100% no-repeat, linear-gradient(var(--yellow), var(--yellow)) right / 2px 100% no-repeat; }
+
+/* Botões */
+.tema-aquilo .btn { border-radius: 10px; color: #1C2630; }
+.tema-aquilo .btn::before { content: '▸ '; }
+.tema-aquilo nav .btn::before { content: ''; }
+
+/* Produtos: fichas técnicas com marcas de canto */
+.tema-aquilo .card { border: 1.5px dashed rgba(126, 170, 214, .45); border-radius: 6px; background: linear-gradient(rgba(126, 170, 214, .06) 1px, transparent 1px) 0 0 / 22px 22px, linear-gradient(90deg, rgba(126, 170, 214, .06) 1px, transparent 1px) 0 0 / 22px 22px, var(--card); }
+.tema-aquilo .card.destaque { border: 2px solid var(--yellow); }
+.tema-aquilo .card::before { content: ''; position: absolute; inset: 8px; pointer-events: none; z-index: -1; background: linear-gradient(var(--yellow), var(--yellow)) 0 0 / 16px 2px no-repeat, linear-gradient(var(--yellow), var(--yellow)) 0 0 / 2px 16px no-repeat, linear-gradient(var(--yellow), var(--yellow)) 100% 100% / 16px 2px no-repeat, linear-gradient(var(--yellow), var(--yellow)) 100% 100% / 2px 16px no-repeat; opacity: .7; }
+.tema-aquilo .card .num::before { content: 'Ficha técnica · '; }
+.tema-aquilo .selo { border-radius: 4px; color: #1C2630; }
+.tema-aquilo .card li::before, .tema-aquilo .pontos li::before { content: '⚙'; color: var(--laranja); font-size: .85rem; top: 1px; }
+.tema-aquilo .card.in li::before { display: inline-block; animation: gira 1.2s cubic-bezier(.2, .8, .2, 1) 1; }
+
+/* Montagem: cada peça entra de um lado e encaixa */
+.tema-aquilo .rv { translate: -34px 0; rotate: -2deg; transition: opacity .6s var(--ease), translate .75s var(--ease), rotate .75s var(--ease); transition-delay: calc(var(--d, 0) * .14s); }
+.tema-aquilo .rv:nth-child(even) { translate: 34px 0; rotate: 2deg; }
+.tema-aquilo .rv.in { translate: 0 0; rotate: 0deg; }
+
+/* Passos ligados por uma seta tracejada */
+.tema-aquilo .passo { border: 1.5px dashed rgba(126, 170, 214, .45); border-radius: 6px; position: relative; }
+.tema-aquilo .passo .n { border-radius: 6px; color: #1C2630; }
+.tema-aquilo .passo + .passo::before { content: '↓'; position: absolute; left: 50%; top: -24px; translate: -50% 0; color: var(--yellow); font-weight: 700; animation: seta 1.6s ease-in-out infinite; }
+@keyframes seta { 0%, 100% { translate: -50% -3px; } 50% { translate: -50% 3px; } }
+
+.tema-aquilo .duas > div { border: 1.5px dashed rgba(126, 170, 214, .45); border-radius: 6px; }
+.tema-aquilo .duas h3::before { content: '✓ '; color: var(--green); }
+.tema-aquilo .duas > div + div h3::before { content: '✕ '; color: var(--red); }
+.tema-aquilo .garantia { border-radius: 6px; border-style: dashed; }
+.tema-aquilo .dias { position: relative; }
+.tema-aquilo details { border-style: dashed; border-radius: 6px; }
+.tema-aquilo details[open] { border-color: var(--yellow); border-style: solid; }
+
+@media (min-width: 760px) {
+  .tema-aquilo .mascote { width: 140px; right: -36px; top: -56px; }
+  .tema-aquilo .passo + .passo::before { content: '→'; left: -18px; top: 50%; translate: -50% -50%; animation-name: seta-x; }
+  @keyframes seta-x { 0%, 100% { translate: -70% -50%; } 50% { translate: -30% -50%; } }
+}
