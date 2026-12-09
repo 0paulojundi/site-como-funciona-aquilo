@@ -15,6 +15,14 @@
   {
    "source": "/privacidade/tiktokUiZoK75bz4pd1yIzAMzTYDwhKwbaJ780.txt",
    "destination": "/tiktokUiZoK75bz4pd1yIzAMzTYDwhKwbaJ780.txt"
+  },
+  {
+   "source": "/termos/tiktoktBOp3LDCAS97xuyo8ba3F3NYZpiJYV6A.txt",
+   "destination": "/tiktoktBOp3LDCAS97xuyo8ba3F3NYZpiJYV6A.txt"
+  },
+  {
+   "source": "/termos.html/tiktoktBOp3LDCAS97xuyo8ba3F3NYZpiJYV6A.txt",
+   "destination": "/tiktoktBOp3LDCAS97xuyo8ba3F3NYZpiJYV6A.txt"
   }
  ],
  "cleanUrls": true
